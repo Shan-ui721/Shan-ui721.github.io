@@ -46,6 +46,12 @@ body{
   background-image:radial-gradient(circle,var(--c1) 1.4px,transparent 1.4px);
   background-size:34px 34px;opacity:.2;animation:toolsdrift 16s linear infinite}
 @keyframes toolsdrift{from{background-position:0 0}to{background-position:68px 34px}}
+/* 方块场景（资源包工坊） */
+.scene.s-pix::after{content:"";position:absolute;inset:-12%;
+  background-image:repeating-conic-gradient(var(--c1) 0% 25%,transparent 0% 50%);
+  background-size:30px 30px;opacity:.17;
+  animation:pixdrift 24s linear infinite}
+@keyframes pixdrift{from{background-position:0 0}to{background-position:60px 30px}}
 /* 触控场景（涟漪） */
 .scene.s-touch::after{content:"";position:absolute;left:50%;top:55%;width:10px;height:10px;
   border:2px solid var(--c1);border-radius:50%;transform:translate(-50%,-50%);opacity:0;
@@ -369,6 +375,13 @@ const APPS = [
     c1:'rgba(124,140,255,.5)', c2:'rgba(90,40,180,.4)', scene:'s-stars',
     br:'https://shan-ui721.github.io/Nebula/',
     dl:'https://github.com/Shan-ui721/Nebula/releases/download/v1.0/Nebula-Launcher-v1.0.apk'
+  },
+  {
+    nm:'资源包工坊', en:'PACKSTUDIO', ic:'🧱', ac:'#6ee7a8',
+    desc:'导入一张图就能换方块皮肤；还能造游戏里原本没有的全新方块和自定义成就',
+    c1:'rgba(110,231,168,.5)', c2:'rgba(20,120,90,.35)', scene:'s-pix',
+    br:'https://shan-ui721.github.io/PackStudio/',
+    dl:'https://raw.githubusercontent.com/Shan-ui721/PackStudio/main/index.html'
   }
 ];
 
